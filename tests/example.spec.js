@@ -48,11 +48,46 @@
 // })
 
 //Forward Navigation Demo
+// import { test } from '@playwright/test';
+
+// test('Forward Navigation Demo', async ({ page }) => {
+// await page.goto('https://www.google.com');
+// await page.goto('https://www.github.com');
+
+//     // Go back to google
+//     await page.goBack();
+//     recordVideo:{   //to record this video
+//        dir:'./screen'
+//    }
+
+//     // Go forward to GitHub
+//     await page.goForward();
+
+
+// });
+
+// import { test } from '@playwright/test';
+
+// test('Forward Navigation Demo', async ({ page }) => {
+// await page.goto('https://www.google.com');
+// await page.goto('https://www.github.com');
+
+//     // Go back to google
+//     await page.goBack();
+//     recordVideo:{   //to record this video
+//        dir:'./screen'
+//    }
+
+//     // Go forward to GitHub
+//     await page.goForward();
+
+
+// });
 import { test } from '@playwright/test';
 
 test('Forward Navigation Demo', async ({ page }) => {
 await page.goto('https://www.google.com');
-await page.goto('https://www.github.com');
+await page.goto('https://www.amazon.in');
 
     // Go back to google
     await page.goBack();
@@ -65,5 +100,6 @@ await page.goto('https://www.github.com');
 
 
 });
+
 
 
